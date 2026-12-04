@@ -66,6 +66,8 @@ Các tài khoản demo: `nguyen_van_a`, `tran_thi_b`, `le_van_c`; mật khẩu �
 
 Lệnh không tạo tài khoản, không đổi mật khẩu, không ghi đè dữ liệu, chạy lại không tạo trùng và không gọi dịch vụ ngoài. Demo theo thứ tự: Tổng quan → Lịch tuần → công việc/deadline → tạo và áp dụng kế hoạch → Pomodoro/nhật ký → thống kê → thông báo. Đăng nhập tài khoản khác để kiểm tra dữ liệu được tách riêng.
 
+Khi ba tài khoản demo còn lịch cũ, chạy `python manage.py refresh_demo_dates` trên môi trường cần cập nhật để xem trước, rồi thêm `--apply` để lưu. Lệnh dời ngày theo số tuần đến tuần hiện tại (giờ Việt Nam), giữ thứ trong tuần, tiến độ, mật khẩu và đồng hồ Pomodoro đang chạy/tạm dừng; không gọi dịch vụ ngoài. Lệnh từ chối nếu có đồng bộ Calendar đang chạy hoặc nhật ký sẽ bị chuyển sang tương lai. Chạy lại trong cùng tuần không dời thêm; deploy thông thường không tự chạy lệnh này.
+
 ## Kiểm thử và triển khai
 
 ```powershell
